@@ -1,0 +1,94 @@
+CASSETTE BEASTS BLIND ACCESSIBILITY MOD ENHANCED — QUICK START & HOTKEYS (v0.8.0)
+Maintained by DanialDGaming | Built upon Cassette Beasts Access by patricus
+Windows (NVDA recommended, JAWS, System Access, ZoomText, or Windows SAPI via Tolk)
+Tested on Cassette Beasts version 1.8.2 (full main story playable start-to-finish)
+
+========================================================================
+1. INSTALLATION (FIRST 5 MINUTES)
+========================================================================
+1. Download cassette_beasts_access.pck from the Releases page:
+   https://github.com/DanialDGaming/Cassette-Beasts-Blind-Accessibility-Mod-Enhanced-Release/releases/latest
+2. Open your Cassette Beasts game folder:
+   - Steam: Right-click Cassette Beasts -> Manage -> Browse local files
+   - GOG / Standalone: Open the folder where CassetteBeasts.exe is located
+3. Open (or create) the "mods" folder inside the game folder and place
+   cassette_beasts_access.pck inside it.
+   (No separate DLL downloads needed — Tolk is bundled automatically.)
+4. Enable mod loading:
+   - Steam: Right-click Cassette Beasts -> Properties -> General ->
+     Launch Options -> enter: -load-mods
+   - GOG / Standalone: Add -load-mods to your CassetteBeasts.exe shortcut Target.
+5. Start your screen reader (such as NVDA), then launch Cassette Beasts.
+6. On first launch with mods enabled, the game shows an "Enable mods?" pop-up
+   with Enable focused by default — press Enter once to confirm.
+7. Open Settings, press Ctrl+Left or Ctrl+Right (or Page Up / Page Down) to
+   switch to the Accessibility Mod tab, and apply either:
+   - Optimal Navigation (60 FPS, Less Pop-In — recommended for plugged-in PCs)
+   - Battery Saver (30 FPS, Low CPU — recommended for laptops on battery)
+
+========================================================================
+2. OVERWORLD NAVIGATION & EXPLORATION HOTKEYS
+========================================================================
+Arrow Keys or W/A/S/D      : Walk / navigate menus
+Space / Shift              : Jump, Glide/Flight (in air), Dash/Swim
+R                          : Magnetism
+Ctrl + Space               : Toggle climbing vines and climbable cliffs
+E or Enter                 : Interact / confirm / pick up or put down object
+Page Up / Page Down        : Cycle targets in current category (or Ctrl+Up/Down)
+Ctrl+Page Up / Page Down   : Cycle categories (or Ctrl+Left / Ctrl+Right)
+Ctrl + T                   : Jump straight to Markers category
+Home                       : Re-read selected target, distance, compass & elevation
+Z (or Shift + Home)        : Auto-walk to selected target (Z or Esc to cancel)
+X (or Shift + End)         : Teleport to selected target (escape hatch)
+Ctrl + Z (or Ctrl + End)   : Move to nearest open, connected ground
+Alt + Arrow Keys           : Target-aware compass explore (N, S, W, E)
+C                          : 360-degree surroundings scan
+V                          : Active ability, stamina, and target distance
+P                          : Auto-solve nearby puzzles / ritual spot placement
+Ctrl + R                   : Toggle Manual Navigation Radar (off by default)
+Ctrl + O                   : Toggle Nearby Object Radar (off by default)
+Ctrl + C                   : Toggle 10m distance tracking (on by default)
+Ctrl + V                   : Toggle auto-sprint during auto-walk (off by default)
+Ctrl + F                   : Toggle Auto-Walk Route Failsafe (on by default)
+Ctrl + P / Ctrl + Shift + P: Add / delete custom waypoint (up to 8)
+
+========================================================================
+3. STATUS, QUESTS, PUZZLES & AUDIO DESCRIPTIONS
+========================================================================
+H                          : Overworld health/partner/stamina/quest; Battle summary
+L                          : Location, map sector, coordinates, elevation, time & weather
+T                          : Read tracked quest (plus active puzzle status)
+N / Ctrl + N               : Read short / full Puzzle Guidance on demand
+G                          : Visual audio description of speaker, monster, boss,
+                             cutscene illustration, or live Character Creator preview
+Ctrl + G                   : Describe your own customized player character anywhere
+I                          : Detailed description of focused item, move, sticker,
+                             quest, setting, or character creator style/color
+Ctrl + I                   : Repeat previous dialogue line during choice menus;
+                             spell full text inside text boxes
+Ctrl + K                   : Write debug snapshot to %APPDATA%\CassetteBeasts\mod_debug.log
+
+========================================================================
+4. MENUS, INVENTORY, MAP, BATTLE & CREDITS
+========================================================================
+Alt + A through Z          : First-letter jump in Inventory, Stickers, Tape moves,
+                             Battle Move picker, Tape Storage, and Bestiary
+Ctrl + U (in Stickers tab) : Toggle skipping incompatible stickers (on by default)
+Ctrl + Enter (Quest Log)   : Trigger secondary quest / noticeboard action
+F / Shift + F (Pause Map)  : Cycle unlocked Fast Travel pins (Enter to travel)
+R / Shift + R (Pause Map)  : Cycle active Rogue Fusions closest-first
+1 through 6 (Battle)       : Read combatant status, form, type, HP & statuses
+Ctrl + 1 through 6 (Battle): Read combatant Action Points (AP)
+F / Ctrl + F (Battle)      : Queue or cancel Fusion / check Fusion meter %
+C / Ctrl + C (Battle)      : Wild-encounter collected check / toggle star grades
+Space or P (Credits)       : Mute or resume scrolling credits narration
+
+========================================================================
+5. TROUBLESHOOTING & CREDITS
+========================================================================
+- Windows only (uses Tolk for NVDA, JAWS, System Access, ZoomText, and SAPI).
+- If NVDA does not speak, make sure NVDA is running before starting the game.
+  Check %APPDATA%\CassetteBeasts\mod_debug.log if antivirus or folder
+  permissions blocked copying nvdaControllerClient64.dll next to CassetteBeasts.exe.
+- Full credit to patricus (original Cassette Beasts Access) and Davy Kager (Tolk).
+- Third-party community fan mod; not affiliated with Bytten Studio or Raw Fury.
