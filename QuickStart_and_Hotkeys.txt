@@ -6,14 +6,17 @@ Tested on Cassette Beasts version 1.8.2 (full main story playable start-to-finis
 ========================================================================
 1. INSTALLATION (FIRST 5 MINUTES)
 ========================================================================
-1. Download cassette_beasts_access.pck from the Releases page:
-   https://github.com/DanialDGaming/Cassette-Beasts-Blind-Accessibility-Mod-Enhanced-Release/releases/latest
+1. Download cassette_beasts_blind_accessibility_mod_enhanced.pck:
+   https://github.com/DanialDGaming/Cassette-Beasts-Blind-Accessibility-Mod-Enhanced-Release/releases/latest/download/cassette_beasts_blind_accessibility_mod_enhanced.pck
 2. Open your Cassette Beasts game folder:
    - Steam: Right-click Cassette Beasts -> Manage -> Browse local files
    - GOG / Standalone: Open the folder where CassetteBeasts.exe is located
-3. Open (or create) the "mods" folder inside the game folder and place
-   cassette_beasts_access.pck inside it.
-   (No separate DLL downloads needed — Tolk is bundled automatically.)
+3. Create a new folder named "mods" inside your Cassette Beasts game folder if
+   one does not exist, and place cassette_beasts_blind_accessibility_mod_enhanced.pck
+   inside that mods folder.
+   (If upgrading from the original Cassette Beasts Access mod, remove any old
+   cassette_beasts_access.pck from the mods folder first so they do not conflict.
+   No separate DLL downloads needed — Tolk is bundled automatically.)
 4. Enable mod loading:
    - Steam: Right-click Cassette Beasts -> Properties -> General ->
      Launch Options -> enter: -load-mods

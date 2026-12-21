@@ -1,14 +1,14 @@
 # Cassette Beasts Blind Accessibility Mod Enhanced
 
-![A high-contrast retro-synth banner on a deep midnight-navy background with a subtle glowing blue perspective grid along the bottom. On the left, a sleek angled 1980s cassette tape glows with electric cyan outlines, warm amber-gold reel rings, subtle raised Braille-style dot accents across the tape face, and vibrant cyan and gold sound waves radiating outward from every side. Beside the lower-right corner of the cassette sits a glowing icon of headphones surrounding a golden vertical audio waveform. On the right, large bold text reads "CASSETTE BEASTS" in white, "BLIND ACCESSIBILITY MOD" in warm gold, and "ENHANCED" in bright cyan. Centered along the bottom, a dark navy pill badge outlined in glowing gold reads "SCREEN READER READY - NVDA - JAWS - SAPI" in crisp white letters.](workshop/workshop_preview.jpg)
+![A high-contrast retro-synth banner on a deep midnight-navy background with a subtle glowing blue perspective grid along the bottom. On the left, a sleek angled 1980s cassette tape glows with electric cyan outlines, warm amber-gold reel rings, subtle raised Braille-style dot accents across the tape face, and vibrant cyan and gold sound waves radiating outward from every side. Beside the lower-right corner of the cassette sits a glowing icon of headphones surrounding a golden vertical audio waveform. On the right, large bold text reads "CASSETTE BEASTS" in white, "BLIND ACCESSIBILITY MOD" in warm gold, and "ENHANCED" in bright cyan. Centered along the bottom, a dark navy pill badge outlined in glowing gold reads "SCREEN READER READY - NVDA - JAWS - SAPI" in crisp white letters.](banner.jpg)
 
 **Current Version:** `0.8.0` (Full main story playable start-to-finish — Road to `1.0.0`)  
 **Maintained by:** DanialDGaming
 
 ## Download the Mod
-- **[Click Here to Download the Mod (`cassette_beasts_access.pck`)](https://github.com/DanialDGaming/Cassette-Beasts-Blind-Accessibility-Mod-Enhanced-Release/releases/latest/download/cassette_beasts_access.pck)** — Direct 1-click download of the mod file (always downloads the latest version).
+- **[Click Here to Download the Mod (`cassette_beasts_blind_accessibility_mod_enhanced.pck`)](https://github.com/DanialDGaming/Cassette-Beasts-Blind-Accessibility-Mod-Enhanced-Release/releases/latest/download/cassette_beasts_blind_accessibility_mod_enhanced.pck)** — Direct 1-click download of the mod file (always downloads the latest version).
 - **[Click Here to Download the Quick Start & Hotkeys Guide (`QuickStart_and_Hotkeys.txt`)](https://github.com/DanialDGaming/Cassette-Beasts-Blind-Accessibility-Mod-Enhanced-Release/releases/latest/download/QuickStart_and_Hotkeys.txt)** — Optional plain-text guide you can open in Notepad.
-- *Tip:* Only download `cassette_beasts_access.pck` (plus the optional text guide if you want it). If you visit the [Releases page](https://github.com/DanialDGaming/Cassette-Beasts-Blind-Accessibility-Mod-Enhanced-Release/releases/latest), you can ignore `Source code (zip)` and `Source code (tar.gz)` that GitHub adds automatically at the bottom.
+- *Tip:* Only download `cassette_beasts_blind_accessibility_mod_enhanced.pck` (plus the optional text guide if you want it). If you visit the [Releases page](https://github.com/DanialDGaming/Cassette-Beasts-Blind-Accessibility-Mod-Enhanced-Release/releases/latest), you can ignore `Source code (zip)` and `Source code (tar.gz)` that GitHub adds automatically at the bottom.
 
 ## Jump To
 - [Requirements & Installation](#requirements--installation)
@@ -182,11 +182,12 @@ These hotkeys are active while walking in the overworld or inside buildings (and
 
 ### Installation Steps
 
-1. Download **`cassette_beasts_access.pck`** using the [1-Click Mod Download link](https://github.com/DanialDGaming/Cassette-Beasts-Blind-Accessibility-Mod-Enhanced-Release/releases/latest/download/cassette_beasts_access.pck) (all required Tolk screen-reader files are bundled inside automatically — no extra DLL downloads needed).
+1. Download **`cassette_beasts_blind_accessibility_mod_enhanced.pck`** using the [1-Click Mod Download link](https://github.com/DanialDGaming/Cassette-Beasts-Blind-Accessibility-Mod-Enhanced-Release/releases/latest/download/cassette_beasts_blind_accessibility_mod_enhanced.pck) (all required Tolk screen-reader files are bundled inside automatically — no extra DLL downloads needed).
 2. Locate your Cassette Beasts installation directory:
    - **Steam:** Right-click *Cassette Beasts* in your Steam Library -> **Manage** -> **Browse local files**.
    - **Standalone / GOG:** Open the folder where Cassette Beasts is installed.
-3. Inside the game folder, open the `mods` folder (create a folder named `mods` if one does not exist) and place `cassette_beasts_access.pck` inside it.
+3. Inside the game folder, open the `mods` folder (create a new folder named `mods` if one does not exist) and place `cassette_beasts_blind_accessibility_mod_enhanced.pck` inside it.
+   - **Upgrading from the original *Cassette Beasts Access* mod?** Delete any old `cassette_beasts_access.pck` from your `mods` folder first so the two files do not conflict.
 4. Enable mod loading via the `-load-mods` launch argument:
    - **Steam:** Right-click *Cassette Beasts* -> **Properties** -> **General** -> **Launch Options** and enter `-load-mods`.
    - **Standalone / GOG:** Create a shortcut to `CassetteBeasts.exe`, open the shortcut's **Properties**, and add ` -load-mods` at the end of the **Target** field.
